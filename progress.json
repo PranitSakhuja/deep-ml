@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:22:35.043Z",
+  "generated_at": "2026-12-18T09:40:30.038Z",
   "items": {
     "math:24": {
       "kind": "math",
@@ -185,6 +185,19 @@
       "last_pushed_at": "2026-12-18T09:22:34.267Z",
       "language": "python",
       "lines": 9
+    },
+    "intuition:grading-its-own-homework": {
+      "kind": "intuition",
+      "id": "grading-its-own-homework",
+      "title": "Grading its own homework",
+      "difficulty": "easy",
+      "category": "Classic machine learning",
+      "url": "https://www.deep-ml.com/intuition/grading-its-own-homework",
+      "path": "intuition/grading-its-own-homework-grading-its-own-homework",
+      "first_solved_at": "2026-12-18T09:40:28.908Z",
+      "last_pushed_at": "2026-12-18T09:40:28.908Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
