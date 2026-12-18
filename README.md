@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**17** solved · 5 problems · 1 labs · 5 math · 6 intuition
+**18** solved · 5 problems · 1 labs · 5 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -44,6 +44,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-18 | [solution](intuition/match-score-match-score) |
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-18 | [solution](intuition/scores-into-chances-scores-into-chances) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-18 | [solution](intuition/walk-downhill-walk-downhill) |
+| [Which sum comes up most?](https://www.deep-ml.com/intuition/which-sum-comes-up-most) | easy | 2026-12-18 | [solution](intuition/which-sum-comes-up-most-which-sum-comes-up-most) |
 
 ---
 
