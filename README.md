@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**11** solved · 5 problems · 1 labs · 5 math · 0 intuition
+**12** solved · 5 problems · 1 labs · 5 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -33,6 +33,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-10-05 | [solution](math/0024-information-theory-entropy) |
 | [Log-Likelihood Gradients](https://www.deep-ml.com/math-problems/38) | medium | 2026-10-08 | [solution](math/0038-log-likelihood-gradients) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-10-07 | [solution](math/0032-softmax-and-cross-entropy) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-18 | [solution](intuition/scores-into-chances-scores-into-chances) |
 
 ---
 
